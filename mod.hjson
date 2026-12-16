@@ -26,4 +26,6 @@
 subtitle: "[#93e2ee[]]0.04-Alpha: Mod indev."
   minGameVersion: "146"
   Java: true
+hideBrowser: true
+hidden: true
 }
